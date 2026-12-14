@@ -12,7 +12,7 @@ echo.
 
 REM ==================================================
 REM  EDIT THESE THREE LINES TO YOUR GITHUB
-set "GH_USER=killywilly"
+set "GH_USER=To4ka864"
 set "GH_REPO=discordnuke"
 set "GH_BRANCH=main"
 REM ==================================================
